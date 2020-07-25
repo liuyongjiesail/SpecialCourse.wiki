@@ -1,6 +1,3 @@
-# SpecialCourse
-Program design and algorithm from Peking University
-## 计算导论与C语言基础
 ### 第一周：计算机的基本原理
 #### 从数学危机到图灵机
 #### 图灵机的基本构成
