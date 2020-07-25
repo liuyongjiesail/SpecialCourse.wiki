@@ -39,3 +39,6 @@
 - 我的程序运行起来快了一些
 
 ### 下载、安装和使用IDE,使用IDE进行调试
+- Visual Studio
+- Eclipse
+- Netbeans
