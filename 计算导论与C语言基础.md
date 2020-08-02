@@ -67,6 +67,11 @@
 
 ## 第六周：理性认识C程序 导论
 ### C语言的由来
+- 1954~1956年IBM的John Backus和他的研究小组研发了 FORTRAN 语言（第一个高级语言），目前仍在使用，特别是数学计算领域
+- 1960年Alan J. Perlis 发表了 algol60语言报告。A语言诞生。1963年，剑桥大学又在algol60基础上推出了 combined programming language (CPL)。
+- 1967年著名教授 Matin Richards 对CPL进行了简化，退出了 BCPL，basic combined programming language. 成为当时比较流行的的一门语言
+- 1970年贝尔实验室，有个人叫，Ken Thompson 在BCPL基础上，搞成了一个B语言，用B语言写了一个操作系统UNIX。（为了在一个淘汰的计算机上玩一个游戏所得）
+- 1972~1973年 Dennis Ritchie 和 Ken Thompson 在B语言基础上发展和完善了C语言，并使用C重写了UNIX。
 ### C语言的标准
 ### C语言的构成
 ### 编程作业
